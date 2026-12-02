@@ -55,6 +55,20 @@ Holzpfahl mit eingeritzten Flutmarken, Fußgängerbrücke über den Kanal aus zw
 festgehalten (Annalen, Palermostein), ein einfacher Holzpfahl ist eine vorsichtige Darstellung (die steinernen
 Nilmesser sind jünger).
 
+**Kapitel 2 „Wer hat das Sagen?“ (Abschnitt A):** keine fremden Modelle. Seni (Feldmesser) und Meru (Schreiber) aus
+denselben MakeHuman-Grundpaketen wie oben (Häute „middleage_african_male“ bzw. „young_african_male“, Haar „short02“,
+Brauen „eyebrow004“/„eyebrow010“, alle CC0). Selbst gebaut (`figuren.py`, `requisiten_k2.py`):
+- Amtsstab (gerader Holzstab) und Seilrolle; Messseil aus Pflanzenfaser mit Knoten in gleichen Abständen, zwei
+  Holzpflöcke. Epochenprüfung: Feldvermessung mit geknotetem Seil („Seilspanner“) ist in Ägypten belegt, die
+  Grabbilder mit Messseil sind jünger (Neues Reich), das Verfahren gilt aber schon für das Alte Reich; kein Metall.
+- Grenzstein aus Kalkstein, roh behauen, **ohne Zeichen** (keine Schrift, damit keine falsche Hieroglyphe).
+- Schreibplatz: Schilfmatte, Schreibpalette aus Holz mit schwarzer und roter Farbmulde und Binse, Wassernapf aus Ton,
+  Papyrusrolle auf dem Schoß, Binse hinter dem Ohr; Hohlmaß aus Holz und zwei geflochtene Körbe. Epochenprüfung:
+  Palette mit zwei Mulden, Binse und Wassernapf zeigt die Schreiberstatue im Louvre (Altes Reich, 4. oder 5. Dynastie); der
+  Schneidersitz folgt ihr. Kornmaße und Körbe sind in Grabbildern des Alten Reichs beim Abmessen der Ernte dargestellt.
+- Tonsiegel mit Schnur am Kornspeicher, ohne lesbares Zeichen. Epochenprüfung: Tonverschlüsse mit Siegelabdruck an
+  Türen und Behältern sind seit der Frühzeit belegt.
+
 Nicht verwendet: das Zusatzpaket „faceunits01“ (Gesichtsformen), weil auf seiner Seite keine Lizenz angegeben ist.
 Das Blinzeln ist selbst gebaut.
 

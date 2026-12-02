@@ -69,6 +69,28 @@ Brauen „eyebrow004“/„eyebrow010“, alle CC0). Selbst gebaut (`figuren.py`
 - Tonsiegel mit Schnur am Kornspeicher, ohne lesbares Zeichen. Epochenprüfung: Tonverschlüsse mit Siegelabdruck an
   Türen und Behältern sind seit der Frühzeit belegt.
 
+**Kapitel 2, Abschnitt B (Halle des Wesirs):** keine fremden Modelle.
+
+| Titel | Verwendung | Urheber | Link | Lizenz | Epochenprüfung |
+|---|---|---|---|---|---|
+| Haar „bob02“ (MakeHuman-Grundpaket) | Perücke des Wesirs Iunu: gerade geschnitten, fast schwarz umgefärbt | MakeHuman-Team | https://www.makehumancommunity.org | CC0 | Glatte, gerade geschnittene Perücke, wie sie Beamte des Alten Reichs auf Statuen und Reliefs tragen; kein Königskopftuch, keine Krone. |
+| Haut „middleage_african_male“, Brauen „eyebrow006“/„eyebrow002“ | Iunu und Hesi | MakeHuman-Team | wie oben | CC0 | Braune Haut ohne Schmuck; Hesi ist kahl geschoren wie Priester auf Darstellungen des Alten Reichs. |
+| Foto „Le Scribe accroupi - Musée du Louvre Antiquités égyptiennes E 3023.jpg“ | Bild im Datenfund H7 (`public/bilder/schreiberstatue.webp`, 917 × 1024 px) | Shonagon (Wikimedia Commons) | https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg | CC0 | Echtes Fundstück aus dem Alten Reich (4. oder 5. Dynastie); gehört zur Ebene „Heute wissen wir“ und erscheint nur im Datenfund, nicht in der Welt. |
+
+Selbst gebaut (`blender/scripts/halle.py`, `tools/halle_texturen.py`, `figuren.py`):
+- Halle aus Lehmziegeln mit Kalkputz, Flachdach aus Palmstämmen und Schilfmatten, hohe Fensterschlitze mit Steinpfosten,
+  Holzsäulen auf Steinbasen, Podest mit zwei Stufen, Regal mit Papyrusrollen, Truhen und Tonkrügen, Holzbank, Schilfmatten,
+  Hof mit Lehmmauern. Epochenprüfung: Flachdach, Lehmziegel, Holzsäulen und Fensterschlitze unter der Decke entsprechen
+  Wohn- und Amtsbauten des Alten Reichs; keine Kuppel, kein Bogen, keine griechischen oder römischen Säulen.
+- Stuhl mit Tierbeinen (Stierbeine aus Holz) und Wesirstab (gerader Holzstab). Epochenprüfung: Stühle mit Tierbeinen sind
+  aus Gräbern des Alten Reichs bekannt (zum Beispiel Grabausstattung der Hetepheres) und auf Reliefs dargestellt.
+- Breiter Halskragen aus blauen und grünen Perlen, ohne Gold (Iunu), und Pantherfell über der Schulter (Hesi). Epochenprüfung: Breitkragen tragen hohe Beamte auf
+  Statuen des Alten Reichs; das Pantherfell ist die Amtstracht des Sem-Priesters, schon im Alten Reich dargestellt. Das Fell
+  ist selbst gemalt (Rosetten), kein Foto.
+- Wandbild (`tools/halle_texturen.py`, Abgabe von Getreide): eine große Figur mit Stab (Wesir), daneben kleine Bauern mit
+  Körben und Säcken in zwei Bildstreifen, Kornhaufen, Farbband. Epochenprüfung: Bedeutungsgröße und Bildstreifen wie in
+  Gräbern des Alten Reichs; **ohne Schrift**, ohne Königskopftuch und ohne Krone.
+
 Nicht verwendet: das Zusatzpaket „faceunits01“ (Gesichtsformen), weil auf seiner Seite keine Lizenz angegeben ist.
 Das Blinzeln ist selbst gebaut.
 

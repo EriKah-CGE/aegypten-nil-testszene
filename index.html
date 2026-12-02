@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Am Nil" />
     <title>Ein Dorf am Nil</title>
-    <script type="module" crossorigin src="./assets/index-CTYfJVj1.js"></script>
+    <script type="module" crossorigin src="./assets/index-elrYYl-H.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/math.scalar.functions-D-i-XBaP.js">
     <link rel="modulepreload" crossorigin href="./assets/engineStore-Bn2tApal.js">
     <link rel="modulepreload" crossorigin href="./assets/internalTexture-B3djGrls.js">
@@ -43,7 +43,7 @@
     <link rel="modulepreload" crossorigin href="./assets/flowGraphBlock-BvwcdF01.js">
     <link rel="modulepreload" crossorigin href="./assets/flowGraphExecutionBlock-CdaAygpB.js">
     <link rel="modulepreload" crossorigin href="./assets/flowGraphExecutionBlockWithOutSignal-BKl2wNQa.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DmMyN1vW.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DF8kEVK2.css">
   </head>
   <body>
     <canvas id="szene"></canvas>
@@ -68,6 +68,16 @@
     </div>
 
     <div id="ui" hidden></div>
+
+    <!-- Kapitel 2: Texttafel beim Wechsel zwischen Dorf und Halle des Wesirs (main.ts, ortWechseln) -->
+    <div id="uebergang" class="overlay" hidden>
+      <div class="karte uebergang-karte">
+        <h2 id="uebergang-titel"></h2>
+        <p id="uebergang-text" class="uebergang-text"></p>
+        <p id="uebergang-stand" class="ladestand"></p>
+        <button id="uebergang-weiter" type="button" disabled>Weiter</button>
+      </div>
+    </div>
 
     <div id="joy-basis"><div id="joy-knopf"></div></div>
     <button id="testknopf" hidden>Testanzeige</button>

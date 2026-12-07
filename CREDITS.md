@@ -114,14 +114,14 @@ Stimmen aus der Stimmenliste des Kontos; Einstellungen und IDs in `docs/kapitel1
 | Titel | Verwendung | Urheber | Lizenz | Epochenprüfung |
 |---|---|---|---|---|
 | Stimme „Hans – Deep Warm German“ (43H9TfBpRZiNdzjX9Acg) | Kai, K1 bis K11 | ElevenLabs-Stimmenbibliothek | Nutzung nach den ElevenLabs-Bedingungen des Kontos | Nur gesprochener Text aus `kapitel1.json`, keine Musik, keine modernen Geräusche. |
-| Stimme „Mona – Warm Alto-Voice, Calm & Friendly“ (sa2Ndyhs1V7h8EXKT9mV) | Nebet, N1 bis N6 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
-| Stimme „Klaus“ (emaquQTrA3oQcKQqyEHg) | Idu, I1 bis I4 (seit 02.12.2026, vorher „Heribert deutsch“) | im ElevenLabs-Konto erzeugte Stimme | wie oben | wie oben |
+| Stimme „Mona – Warm Alto-Voice, Calm & Friendly“ (sa2Ndyhs1V7h8EXKT9mV) | Nebet, N1 bis N7 (N7 je Jahreszeit) | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „Klaus“ (emaquQTrA3oQcKQqyEHg) | Idu, I1 bis I5 (I5 je Jahreszeit; seit 02.12.2026, vorher „Heribert deutsch“) | im ElevenLabs-Konto erzeugte Stimme | wie oben | wie oben |
 | Stimme „Clemens Hartmann 4 – Breaking News“ (gnF5qCDI1EmWwqRYMHxn) | Seni, S1 bis S4 | ElevenLabs-Stimmenbibliothek | wie oben | Nur gesprochener Text aus `kapitel2.json`. |
 | Stimme „Lennard – Warm & Trustworthy“ (HNYELfQMgCeL9N0RGyxo) | Meru, M1 bis M8 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
 | Stimme „Vitali – Deep German Narrator“ (NncRzVbOpx5d3mnv8Ss4) | Iunu, W1 bis W4 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
 | Stimme „Richard“ (YD1c4fsz9cn8S3rlDqYu) | Hesi, P1 bis P3 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
 | Stimme „Anneke – German Non-Fiction Educational“ (m1xJVQ4AuvhAWXoSQdeA) | Datenfunde H1 bis H8 | ElevenLabs-Stimmenbibliothek | wie oben | Erzählstimme der Gegenwart („Heute wissen wir“), darf modern klingen. |
-| Wasser am Ufer (`public/audio/wasser.mp3`) | Umgebung, Schleife 23 s | ElevenLabs Sound Effects, verlängert mit `tools/umgebung_schleifen.py` | wie oben | Kleine Wellen an einem Schlammufer mit Schilf; ohne Motor, Stimmen oder Maschinen (so beschrieben und gemessen gleichmäßig). |
+| Wasser, ruhiger Strom (`public/audio/wasser.mp3`, seit 07.12.2026) | Umgebung, Schleife 64 s | ElevenLabs Sound Effects (zwei Proben: gleichmäßiges Flussrauschen, sanftes Anschwappen am Schilf), zusammengesetzt mit `tools/wasser_neu.py` | wie oben | Breiter, langsamer Fluss mit Schilfufer; kein Motor, keine Stimmen, keine Maschinen, kein Plätschern eines Bachs (gemessen: kaum Energie über 2 kHz, keine schnellen Spitzen). Die frühere Fassung (23 s, Wellen am Ufer) liegt nur noch zum Vergleich in `docs/kapitel1/abschnitt_F/proben/`. |
 | Leichter Wind (`public/audio/wind.mp3`) | Umgebung, Schleife 19 s; in der Halle allein, leiser und gedämpft | wie oben | wie oben | Wind in Schilf und Palmblättern; zeitlos. |
 | Vögel (`public/audio/voegel.mp3`) | Umgebung, Schleife 37 s, einzelne Rufe locker verteilt | wie oben | wie oben | Beschrieben als kleine Singvögel in Palmen, ausdrücklich ohne Hahn und ohne Hühner (Hühner sind im Alten Reich nicht erlaubt). Nur maschinell geprüft, nicht von Menschen abgehört: bitte in der Hörprobe gegenhören. |
 | Piepen der Zeitdrohne | Signal | im Browser erzeugt (`Ton.piep`) | – | Bedienelement der Gegenwart, gehört nicht zur Zeit. |

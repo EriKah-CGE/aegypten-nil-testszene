@@ -91,6 +91,35 @@ Selbst gebaut (`blender/scripts/halle.py`, `tools/halle_texturen.py`, `figuren.p
   Körben und Säcken in zwei Bildstreifen, Kornhaufen, Farbband. Epochenprüfung: Bedeutungsgröße und Bildstreifen wie in
   Gräbern des Alten Reichs; **ohne Schrift**, ohne Königskopftuch und ohne Krone.
 
+**Kapitel 2 neu, Schritt N (Hauptstadt: Hafen und Werkstatthof):** keine fremden Modelle. Satit, Neferu, Ankhu, Pepi,
+Nachti, Eset und der Träger aus denselben MakeHuman-Grundpaketen (Häute „middleage_african_male/female“,
+„young_african_male“, Haar „short02“ bzw. „long01“ (Eset, schulterlang geschnitten), Brauen „eyebrow001/002/004/006/010“,
+alle CC0); Satit mit selbst gebautem Kopftuch. Alles andere selbst gebaut (`blender/scripts/stadt.py`,
+`figuren_k2.py`); Texturen aus dem Projekt (Lehmputz, Ziegel, Boden) und der neue Sockelstreifen (`stadtsockel`,
+selbst berechnet). Epochenprüfung je Gegenstand:
+- Weiße Mauer mit Nischen und Torbau mit geradem Holzsturz (kein Bogen): Nischenfassade wie an Königsbauten der Frühzeit
+  und des Alten Reichs; „Weiße Mauern“ = Name von Memphis (H6).
+- Reihe großer Kuppelspeicher auf einem Sockel mit Treppe, Luken und Tonsiegeln: Speicherreihen aus Grabbildern und
+  Modellen bekannt; Tonverschlüsse seit der Frühzeit belegt.
+- Anlegestelle aus Holz mit Pfahlreihe, zwei Papyrusboote, ein Lastschiff aus Holz mit eingerolltem Rechtecksegel und zwei Steuerrudern
+  am Heck (erlaubt laut CLAUDE.md); Kornsäcke aus Leinen und Tonkrüge am Ufer (Grabreliefs, z. B. Ti).
+- Markt mit Tüchern auf dem Boden, Körben mit Zwiebeln, Lauch, Feigen, Fisch, Krügen und Stoffballen; Tauschhandel ohne
+  Münzen (Grab des Niankhchnum und Chnumhotep, 5. Dynastie). Händlerin Eset laut Konzept (in diesen Szenen handeln
+  überwiegend Männer, vertretbar).
+- Bäckerei: Teigtrog, Reibstein (keine Drehmühle), kegelförmige Brotformen in der Glut, Bierkrüge mit Lehmstopfen
+  (Reliefs des Ti, Bäckereien bei Giseh).
+- Töpferei: niedrige, von Hand gedrehte Scheibe (keine Fußscheibe), Reihen trocknender Krüge, hoher Lehmofen (Ti).
+- Tischlerei: Brett an einen Pfosten geschnürt, Kupfersäge, Dechsel, Meißel, Bogenbohrer, halbfertige Truhe und Stuhl, Bretter (Ti,
+  Möbel der Hetepheres); kein Eisen.
+- Goldschmiede: Glutbecken mit Tiegel, Blasrohre mit Tondüse, Waage mit Steingewichten, Gussformen (Reliefs des
+  Mereruka und Ti); Pepi trägt keinen Schmuck.
+- Aufseher Nachti mit Stab auf einer Lehmziegel-Erhöhung (Arbeitsszenen; Erhöhung als Spielhilfe), Tisch mit Krug und
+  kegelförmigen Broten als Lohn (H9; Brot und Bier als Lohn in Listen der Arbeitersiedlung Giseh).
+- Vorhalle mit vier eckigen Pfeilern (wie Taltempel des Chephren), keine runden Säulen; Schattendächer aus Matten auf
+  Holzpfosten; Dattelpalmen mit Rispen; ferne Stadt aus Lehmziegelhäusern mit Flachdach, eine glatte Pyramide aus
+  hellem Kalkstein weit im Südwesten (Giseh und Sakkara liegen westlich der Hauptstadt).
+- Bilder der Personen für die Pyramide (`public/bilder/personen/*.webp`): selbst gerendert aus den Figuren.
+
 Nicht verwendet: das Zusatzpaket „faceunits01“ (Gesichtsformen), weil auf seiner Seite keine Lizenz angegeben ist.
 Das Blinzeln ist selbst gebaut.
 

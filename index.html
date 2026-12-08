@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Am Nil" />
     <title>Ein Dorf am Nil</title>
-    <script type="module" crossorigin src="./assets/index-CdzpQ0ly.js"></script>
+    <script type="module" crossorigin src="./assets/index-DY_NMiPd.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/math.scalar.functions-D-i-XBaP.js">
     <link rel="modulepreload" crossorigin href="./assets/engineStore-Bn2tApal.js">
     <link rel="modulepreload" crossorigin href="./assets/internalTexture-B3djGrls.js">
@@ -43,7 +43,7 @@
     <link rel="modulepreload" crossorigin href="./assets/flowGraphBlock-BvwcdF01.js">
     <link rel="modulepreload" crossorigin href="./assets/flowGraphExecutionBlock-CdaAygpB.js">
     <link rel="modulepreload" crossorigin href="./assets/flowGraphExecutionBlockWithOutSignal-BKl2wNQa.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BOuq860s.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-TmZBxf2s.css">
   </head>
   <body>
     <canvas id="szene"></canvas>
@@ -76,6 +76,20 @@
         <p id="uebergang-text" class="uebergang-text"></p>
         <p id="uebergang-stand" class="ladestand"></p>
         <button id="uebergang-weiter" type="button" disabled>Weiter</button>
+      </div>
+    </div>
+
+    <!-- Einleitung "Dein Auftrag" (src/einleitung.ts, Texte aus der Inhaltsdatei, Feld "einleitung") -->
+    <div id="einleitung" class="overlay" hidden>
+      <div class="karte einleitung-karte rollbar">
+        <div class="einleitung-kopf">
+          <h2 id="einleitung-titel"></h2>
+          <button id="einleitung-vorlesen" class="vorlesen" type="button">Vorlesen</button>
+        </div>
+        <div id="einleitung-text" class="einleitung-text"></div>
+        <div id="einleitung-steuerung" class="einleitung-steuerung"></div>
+        <p id="einleitung-stand" class="ladestand"></p>
+        <button id="einleitung-los" type="button">Los geht's</button>
       </div>
     </div>
 

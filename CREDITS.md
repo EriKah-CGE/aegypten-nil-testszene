@@ -149,7 +149,13 @@ Stimmen aus der Stimmenliste des Kontos; Einstellungen und IDs in `docs/kapitel1
 | Stimme „Lennard – Warm & Trustworthy“ (HNYELfQMgCeL9N0RGyxo) | Meru, M1 bis M8 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
 | Stimme „Vitali – Deep German Narrator“ (NncRzVbOpx5d3mnv8Ss4) | Iunu, W1 bis W4 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
 | Stimme „Richard“ (YD1c4fsz9cn8S3rlDqYu) | Hesi, P1 bis P3 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
-| Stimme „Anneke – German Non-Fiction Educational“ (m1xJVQ4AuvhAWXoSQdeA) | Datenfunde H1 bis H8 | ElevenLabs-Stimmenbibliothek | wie oben | Erzählstimme der Gegenwart („Heute wissen wir“), darf modern klingen. |
+| Stimme „Pauli – authentic & optimistic“ (S87WJpstXs0Ge2ukRiXJ) | Satit, B1 bis B3 (seit 08.12.2026, Schritt T) | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „Daniel – Warm & deep male voice“ (lGyV3dMVqInrWSRAnaaq) | Neferu, T1 bis T3 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „Markus Kästler – Rich, Masculine & Confident“ (AbeORHEnJy68TSXZpg3m) | Ankhu, Z1 bis Z3 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „Heribert deutsch“ (yR6YPi6ytQSGBZ0uKFQl) | Pepi, G1 bis G3 (bis 02.12.2026 Idu) | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „Russell – Steady, Natural and Direct“ (dT6sKgPdhCdttFiM2eHs) | Nachti, A1 bis A3 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „ENNIAH – Friendly & Motivating“ (WHaUUVTDq47Yqc9aDbkH) | Eset, E1 bis E3 | ElevenLabs-Stimmenbibliothek | wie oben | wie oben |
+| Stimme „Anneke – German Non-Fiction Educational“ (m1xJVQ4AuvhAWXoSQdeA) | Datenfunde H1 bis H9, Einleitungen EIN1 und EIN2 | ElevenLabs-Stimmenbibliothek | wie oben | Erzählstimme der Gegenwart („Heute wissen wir“), darf modern klingen. |
 | Wasser, ruhiger Strom (`public/audio/wasser.mp3`, seit 07.12.2026) | Umgebung, Schleife 64 s | ElevenLabs Sound Effects (zwei Proben: gleichmäßiges Flussrauschen, sanftes Anschwappen am Schilf), zusammengesetzt mit `tools/wasser_neu.py` | wie oben | Breiter, langsamer Fluss mit Schilfufer; kein Motor, keine Stimmen, keine Maschinen, kein Plätschern eines Bachs (gemessen: kaum Energie über 2 kHz, keine schnellen Spitzen). Die frühere Fassung (23 s, Wellen am Ufer) liegt nur noch zum Vergleich in `docs/kapitel1/abschnitt_F/proben/`. |
 | Leichter Wind (`public/audio/wind.mp3`) | Umgebung, Schleife 19 s; in der Halle allein, leiser und gedämpft | wie oben | wie oben | Wind in Schilf und Palmblättern; zeitlos. |
 | Vögel (`public/audio/voegel.mp3`) | Umgebung, Schleife 37 s, einzelne Rufe locker verteilt | wie oben | wie oben | Beschrieben als kleine Singvögel in Palmen, ausdrücklich ohne Hahn und ohne Hühner (Hühner sind im Alten Reich nicht erlaubt). Nur maschinell geprüft, nicht von Menschen abgehört: bitte in der Hörprobe gegenhören. |
